@@ -54,7 +54,7 @@ Using `gcc hello.c` creates `a.exe` file by default in the Windows. If you want 
 gcc hello.c -o hello.exe
 ```
 
-This creates `hello.exe file` instead of `a.exe`
+This creates `hello.exe` file instead of `a.exe`
 
 In the command above
 - gcc : use the C compiler
