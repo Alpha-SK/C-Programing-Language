@@ -1,9 +1,10 @@
-# The C Programing Language
+# The C Programming Language
 
-Hi, I have decided to learn the C language (I know, I know... Who learns C language in the age of all the massive languages and AI) so I want to feel coding as I used to before the AI. I used to code but now I have forgotton everyting and would like to restart. So lets do it together, me and my windows pc. 
+I have decided to learn the C language. I used to code, but I have forgotten a lot and would like to start again. I want to experience coding as I used to, without relying on AI for code help. I can use AI for other kinds of help, including documentation and learning support.
 
-All the guides and material available here are Windows PC specific. 
+The guides and learning materials here are specific to a Windows PC unless a section says otherwise.
 
-## What are we going to do here?
-We are going to learn C (yes), from a book (what!!!), no AI for code help (can use for other help!) and just be a OG coder again. 
+## What We Are Going to Do
+
+We are going to learn C from a book, write the code ourselves, and work toward becoming confident programmers again.
 
