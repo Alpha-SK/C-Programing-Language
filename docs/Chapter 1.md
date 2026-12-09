@@ -1,63 +1,77 @@
 # Chapter 1: A Tutorial Introduction
 
-### Setup
-**Step 1:** 
-To run C programs, MinGW is requied. Click here to download -> [MinGW](https://sourceforge.net/projects/mingw/)
-Download MinGW and install it with the basic packages.
+## Setup
 
-**Step 2:**
-Once MinGW is installed add environment variable path for MinGW bin folder. Follow the steps below:
-1. Press Start and search "Environment Variable". System Properties PopUp will apperar. 
-2. In System Properties, Go to Advance Tab and click "Environment Variable" button below. New PopUp will appear for Environment Variable.
-3. Double Click on Path variable in the User Variables table to open new PopUp for Edit Environment Variable and click on "New" button.
-4. Paste MinGW bin folder location, by default at `C:\MinGW\bin`. 
-5. Click Ok in all the PopUps to apply setting.
-6. You are good to go.
+### Step 1: Install MinGW
 
-**Step 3:**
-The VS code is ready to use. Write a code and run it using the Play button at the top right to run the code. 
+To compile C programs on Windows with MinGW, download it from [MinGW on SourceForge](https://sourceforge.net/projects/mingw/) and install it with the basic packages.
 
-Install following extensions as well for coding experience. 
+### Step 2: Add MinGW to the `Path` Environment Variable
+
+After installing MinGW, add its `bin` folder to your `Path` environment variable:
+
+1. Press **Start** and search for **Environment Variables**. The **System Properties** window will appear.
+2. In **System Properties**, open the **Advanced** tab and select **Environment Variables**.
+3. In the **User variables** section, select `Path`, then select **Edit**.
+4. Select **New** and enter the MinGW `bin` folder location. The default location is `C:\MinGW\bin`.
+5. Select **OK** in each window to apply the changes.
+
+### Step 3: Prepare Visual Studio Code
+
+Visual Studio Code is ready to use. Write your program and select the **Play** button in the top-right corner to run it.
+
+For a better C development experience, install these extensions:
+
 1. [C/C++ Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack)
 2. [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner)
 
+## Compiling and Running from a Terminal
 
+### Unix
 
-## Code Runing using Terminal
+On a Unix system, compile the source file with:
 
-In UNIX System, to compile the code the command used is
-
-```powershell
+```sh
 cc hello.c
 ```
 
-which gives `a.out` compiled file, which can be run in the terminal of UNIX by directly running the file
-```powershell
-a.out
+This creates an executable named `a.out`. Run it from the current directory with:
+
+```sh
+./a.out
 ```
 
-But we will be using Windows for out coding and compilation. 
-In Windows, we can either run the code directly using the Play button in the top right of VS code. But if using terminal to compile code, use the below mentioned way.
+### Windows
 
-In terminal, Powershell/Command Prompt, to compile the C code, use the following command
-```cmd
+On Windows, you can run a program with the **Play** button in Visual Studio Code. To compile it from a terminal, open PowerShell or Command Prompt and run:
+
+```powershell
 gcc hello.c
 ```
 
-this creates `a.exe` file. you can run this file directly in the terminal to get the output of the code. 
+This creates an executable named `a.exe`. In PowerShell, run it with:
+
+```powershell
+.\a.exe
+```
+
+In Command Prompt, run it with:
+
 ```cmd
 a.exe
 ```
 
-Using `gcc hello.c` creates `a.exe` file by default in the Windows. If you want a specific file name, run the command
-```cmd
+To choose a different executable name, use the `-o` option:
+
+```powershell
 gcc hello.c -o hello.exe
 ```
 
-This creates `hello.exe` file instead of `a.exe`
+This creates `hello.exe` instead of `a.exe`.
 
-In the command above
-- gcc : use the C compiler
-- hello.c : Compile the file hello.c (Source file)
-- -o : Specify the compiled file name
-- hello.exe : The compiled file name
+In this command:
+
+- `gcc` invokes the C compiler.
+- `hello.c` is the source file to compile.
+- `-o` specifies the name of the output file.
+- `hello.exe` is the name of the compiled executable.
